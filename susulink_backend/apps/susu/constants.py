@@ -1,0 +1,23 @@
+class VotingPolicy:
+    VOTING_WINDOW_MINUTES = 60
+    MAX_RUNOFFS = 1
+    QUORUM_NUMERATOR = 1
+    QUORUM_DENOMINATOR = 2
+    QUORUM_OFFSET = 1
+
+
+class RecipientPolicy:
+    ALLOW_SELF_VOTE = True
+    MAX_RUNOFFS = 1
+
+
+SUPPORTED_PAYOUT_PROVIDERS = [
+    "MTN_MOMO",
+    "TELECEL_CASH",
+    "AT_MONEY",
+]
+
+
+class PayoutPolicy:
+    MINIMUM_VERIFIED_ACCOUNT_AGE_DAYS = 0
+    PREFER_PRIMARY_ACCOUNT = True

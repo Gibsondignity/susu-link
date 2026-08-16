@@ -29,9 +29,11 @@ yarn-error.*
 # macOS
 .DS_Store
 *.pem
+.claude
 
 # local env files
 .env*.local
+susulink_backend/venv
 
 # typescript
 *.tsbuildinfo
